@@ -1,43 +1,5 @@
 [
   {
-    "id": 32182,
-    "title": "AlgoConnect Quantathon - 2026",
-    "displayed_location": {
-      "icon": "map-marker-alt",
-      "location": "AlgoConnect - Montréal Offices"
-    },
-    "open_state": "open",
-    "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/975/801/datas/medium_square.jpg",
-    "analytics_identifier": "AlgoConnect Quantathon - 2026 (32182)",
-    "url": "https://algoconnect-quantathon-2026.devpost.com/",
-    "time_left_to_submission": "about 9 hours left",
-    "submission_period_dates": "Nov 22 - 28, 2026",
-    "themes": [
-      {
-        "id": 3,
-        "name": "Fintech"
-      },
-      {
-        "id": 6,
-        "name": "Machine Learning/AI"
-      }
-    ],
-    "prize_amount": "$<span data-currency-value>700</span>",
-    "prizes_counts": {
-      "cash": 1,
-      "other": 0
-    },
-    "registrations_count": 25,
-    "featured": false,
-    "organization_name": "AlgoConnect x QUARCC",
-    "winners_announced": false,
-    "submission_gallery_url": "https://algoconnect-quantathon-2026.devpost.com/project-gallery",
-    "start_a_submission_url": "https://algoconnect-quantathon-2026.devpost.com/challenges/start_a_submission",
-    "invite_only": true,
-    "eligibility_requirement_invite_only_description": "Approved participants",
-    "managed_by_devpost_badge": false
-  },
-  {
     "id": 31484,
     "title": "2026-2027 Fall ESE Senior Design",
     "displayed_location": {
@@ -91,7 +53,7 @@
     "analytics_identifier": "Creators AI Winter Challenge  (32133)",
     "url": "https://creators-ai-winter-challenge.devpost.com/",
     "time_left_to_submission": "1 day left",
-    "submission_period_dates": "Nov 19 - 29, 2026",
+    "submission_period_dates": "Nov 19 - 30, 2026",
     "themes": [
       {
         "id": 21,
@@ -111,12 +73,54 @@
       "cash": 0,
       "other": 7
     },
-    "registrations_count": 134,
+    "registrations_count": 146,
     "featured": false,
     "organization_name": "Creators AI ",
     "winners_announced": false,
     "submission_gallery_url": "https://creators-ai-winter-challenge.devpost.com/project-gallery",
     "start_a_submission_url": "https://creators-ai-winter-challenge.devpost.com/challenges/start_a_submission",
+    "invite_only": false,
+    "eligibility_requirement_invite_only_description": null,
+    "managed_by_devpost_badge": false
+  },
+  {
+    "id": 29914,
+    "title": "Women in Data 2026",
+    "displayed_location": {
+      "icon": "globe",
+      "location": "Online"
+    },
+    "open_state": "upcoming",
+    "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/019/765/datas/medium_square.jpg",
+    "analytics_identifier": "Women in Data 2026 (29914)",
+    "url": "https://women-in-data-2026.devpost.com/",
+    "time_left_to_submission": "Upcoming",
+    "submission_period_dates": "Dec 15 - 18, 2026",
+    "themes": [
+      {
+        "id": 19,
+        "name": "Education"
+      },
+      {
+        "id": 3,
+        "name": "Fintech"
+      },
+      {
+        "id": 6,
+        "name": "Machine Learning/AI"
+      }
+    ],
+    "prize_amount": "€<span data-currency-value>500</span>",
+    "prizes_counts": {
+      "cash": 3,
+      "other": 1
+    },
+    "registrations_count": 5,
+    "featured": false,
+    "organization_name": "women in data",
+    "winners_announced": false,
+    "submission_gallery_url": "https://women-in-data-2026.devpost.com/project-gallery",
+    "start_a_submission_url": "https://women-in-data-2026.devpost.com/challenges/start_a_submission",
     "invite_only": false,
     "eligibility_requirement_invite_only_description": null,
     "managed_by_devpost_badge": false
@@ -132,7 +136,7 @@
     "thumbnail_url": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/987/844/datas/medium_square.jpeg",
     "analytics_identifier": "Global Perceive Drawing Challenge   (32218)",
     "url": "https://perceive-drawing-challenge.devpost.com/",
-    "time_left_to_submission": "22 days left",
+    "time_left_to_submission": "21 days left",
     "submission_period_dates": "Nov 23 - Dec 20, 2026",
     "themes": [
       {
@@ -153,7 +157,7 @@
       "cash": 2,
       "other": 0
     },
-    "registrations_count": 32,
+    "registrations_count": 36,
     "featured": false,
     "organization_name": "Perceive",
     "winners_announced": false,
