@@ -1032,11 +1032,11 @@
     "web3": false,
     "order": 2800,
     "statistics": {
-      "entrants": 1824,
-      "participants": 835,
+      "entrants": 1839,
+      "participants": 845,
       "teams": 0,
-      "submissions": 12986,
-      "runnables": 49069
+      "submissions": 13147,
+      "runnables": 50987
     },
     "session": null,
     "createdAt": "2023-11-28T16:27:18",
@@ -1154,11 +1154,11 @@
     "web3": false,
     "order": 2700,
     "statistics": {
-      "entrants": 1064,
-      "participants": 340,
+      "entrants": 1072,
+      "participants": 343,
       "teams": 0,
-      "submissions": 8831,
-      "runnables": 12464
+      "submissions": 8858,
+      "runnables": 12484
     },
     "session": null,
     "createdAt": "2025-11-06T11:44:26",
@@ -1459,11 +1459,11 @@
     "web3": false,
     "order": 2600,
     "statistics": {
-      "entrants": 1841,
+      "entrants": 1845,
       "participants": 833,
       "teams": 116,
-      "submissions": 21692,
-      "runnables": 20652
+      "submissions": 21699,
+      "runnables": 20661
     },
     "session": null,
     "createdAt": "2026-04-17T17:16:07",
